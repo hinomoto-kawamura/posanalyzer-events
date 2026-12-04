@@ -18465,7 +18465,7 @@
     "TicketStatus": "\u5B8C\u58F2\uFF08SOLD OUT\uFF09",
     "TicketUrl": "https://kyodo-hokuriku.co.jp/event/11579",
     "TicketTone": "soldout",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A16:00\uFF5C\u958B\u59CB\uFF1A17:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A16:00\uFF5C\u958B\u59CB\uFF1A17:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2026-12-05",
@@ -18612,6 +18612,24 @@
     "Note": ""
   },
   {
+    "Date": "2026-12-09",
+    "Venue": "\u6731\u9DFA\u30E1\u30C3\u30BB",
+    "Name": "\u4E00\u822C\u5411\u3051 \u30B9\u30AC\u30EF\u30E9\u304F\u3093\u7D4C\u55B6\u30BB\u30DF\u30CA\u30FC in \u65B0\u6F5F",
+    "Type": "\u30BB\u30DF\u30CA\u30FC\u30FB\u7814\u4FEE",
+    "Start": "19:00",
+    "End": "21:00",
+    "Attendance": 0,
+    "Scale": "\u672A\u78BA\u8A8D",
+    "Source": "\u81EA\u52D5\u53D6\u5F97\uFF1A\u6731\u9DFA\u30E1\u30C3\u30BB\u516C\u5F0F",
+    "SourceUrl": "https://www.tokimesse.com/sp/visitor/event/index?month=12\u0026year=2026",
+    "OutOfPrefecture": 0,
+    "Overseas": 0,
+    "TicketStatus": "",
+    "TicketUrl": "",
+    "TicketTone": "normal",
+    "Note": "\u958B\u50AC\u5834\u6240\uFF1A\u30E1\u30A4\u30F3\u30DB\u30FC\u30EB\uFF5C\u4F1A\u5834\u53CE\u5BB9\u76EE\u5B89\uFF1A700\u4EBA\uFF08\u53C2\u52A0\u4EBA\u6570\u3067\u306F\u306A\u3044\uFF09\uFF5C\u53C2\u52A0\u4EBA\u6570\u672A\u516C\u8868\u30FB\u6839\u62E0\u306E\u306A\u3044\u4EBA\u6570\u88DC\u5B8C\u306A\u3057"
+  },
+  {
     "Date": "2026-12-10",
     "Venue": "\u770C\u6C11\u4F1A\u9928",
     "Name": "\u8449\u52A0\u702C\u592A\u90CE",
@@ -18735,7 +18753,7 @@
     "TicketStatus": "\u767A\u58F2\u4E2D",
     "TicketUrl": "https://kyodo-hokuriku.co.jp/event/11728",
     "TicketTone": "normal",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A16:00\uFF5C\u958B\u59CB\uFF1A17:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A16:00\uFF5C\u958B\u59CB\uFF1A17:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2026-12-13",
@@ -18879,7 +18897,7 @@
     "TicketStatus": "\u5B8C\u58F2\uFF08SOLD OUT\uFF09",
     "TicketUrl": "https://kyodo-hokuriku.co.jp/event/11761",
     "TicketTone": "soldout",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A13:30\uFF5C\u958B\u59CB\uFF1A15:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A13:30\uFF5C\u958B\u59CB\uFF1A15:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2026-12-26",
@@ -18894,10 +18912,10 @@
     "SourceUrl": "https://www.fmniigata.com/concert/2976",
     "OutOfPrefecture": 0,
     "Overseas": 0,
-    "TicketStatus": "\u8CA9\u58F2\u72B6\u6CC1\u672A\u78BA\u8A8D",
-    "TicketUrl": "",
+    "TicketStatus": "\u767A\u58F2\u4E2D",
+    "TicketUrl": "https://www.ryutopia.or.jp/performance/event/42287/",
     "TicketTone": "normal",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u4F1A\u5834\uFF1A\u5927\u30DB\u30FC\u30EB\uFF5C\u958B\u5834\uFF1A14:15\uFF5C\u958B\u59CB\uFF1A15:00\uFF5C\u4F1A\u5834\u5B9A\u54E1\uFF1A1,730\u5E2D\uFF08\u8CA9\u58F2\u6570\u3067\u306F\u306A\u3044\uFF09\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u4F1A\u5834\uFF1A\u5927\u30DB\u30FC\u30EB\uFF5C\u958B\u5834\uFF1A14:15\uFF5C\u958B\u59CB\uFF1A15:00\uFF5C\u4F1A\u5834\u5B9A\u54E1\uFF1A1,730\u5E2D\uFF08\u8CA9\u58F2\u6570\u3067\u306F\u306A\u3044\uFF09\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2027-01-04",
@@ -19059,7 +19077,7 @@
     "TicketStatus": "\u8CA9\u58F2\u72B6\u6CC1\u672A\u78BA\u8A8D",
     "TicketUrl": "",
     "TicketTone": "normal",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A17:00\uFF5C\u958B\u59CB\uFF1A17:30\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A17:00\uFF5C\u958B\u59CB\uFF1A17:30\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2027-01-10",
@@ -19185,7 +19203,7 @@
     "TicketStatus": "\u8CA9\u58F2\u72B6\u6CC1\u672A\u78BA\u8A8D",
     "TicketUrl": "",
     "TicketTone": "normal",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A17:00\uFF5C\u958B\u59CB\uFF1A18:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A17:00\uFF5C\u958B\u59CB\uFF1A18:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2027-01-17",
@@ -19203,7 +19221,7 @@
     "TicketStatus": "\u8CA9\u58F2\u72B6\u6CC1\u672A\u78BA\u8A8D",
     "TicketUrl": "",
     "TicketTone": "normal",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A15:00\uFF5C\u958B\u59CB\uFF1A16:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A15:00\uFF5C\u958B\u59CB\uFF1A16:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2027-01-21",
@@ -19356,7 +19374,7 @@
     "Type": "\u305D\u306E\u4ED6",
     "Start": "17:15",
     "End": "20:00",
-    "Attendance": 10000,
+    "Attendance": 6000,
     "Scale": "\u5927",
     "Source": "\u81EA\u52D5\u53D6\u5F97\uFF1A\u6731\u9DFA\u30E1\u30C3\u30BB\u516C\u5F0F",
     "SourceUrl": "https://www.tokimesse.com/sp/visitor/event/index?month=2\u0026year=2027",
@@ -19437,7 +19455,7 @@
     "TicketStatus": "\u8CA9\u58F2\u72B6\u6CC1\u672A\u78BA\u8A8D",
     "TicketUrl": "",
     "TicketTone": "normal",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A17:30\uFF5C\u958B\u59CB\uFF1A18:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A17:30\uFF5C\u958B\u59CB\uFF1A18:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2027-02-13",
@@ -19530,6 +19548,24 @@
     "Note": ""
   },
   {
+    "Date": "2027-02-20",
+    "Venue": "\u6731\u9DFA\u30E1\u30C3\u30BB",
+    "Name": "\u4E00\u822C\u5411\u3051 AIMYON TOUR 2027 -cosmic%-",
+    "Type": "\u305D\u306E\u4ED6",
+    "Start": "17:15",
+    "End": "20:00",
+    "Attendance": 10000,
+    "Scale": "\u5927",
+    "Source": "\u81EA\u52D5\u53D6\u5F97\uFF1A\u6731\u9DFA\u30E1\u30C3\u30BB\u516C\u5F0F",
+    "SourceUrl": "https://www.tokimesse.com/sp/visitor/event/index?month=2\u0026year=2027",
+    "OutOfPrefecture": 0,
+    "Overseas": 0,
+    "TicketStatus": "",
+    "TicketUrl": "",
+    "TicketTone": "normal",
+    "Note": ""
+  },
+  {
     "Date": "2027-02-21",
     "Venue": "\u6731\u9DFA\u30E1\u30C3\u30BB",
     "Name": "\u3042\u3044\u307F\u3087\u3093",
@@ -19540,6 +19576,24 @@
     "Scale": "\u5927",
     "Source": "\u81EA\u52D5\u53D6\u5F97\uFF1A\u65B0\u6F5F\u5E02\u5927\u898F\u6A21\u30A4\u30D9\u30F3\u30C8",
     "SourceUrl": "https://www.city.niigata.lg.jp/kanko/kanko/promotion/eventschedule.html",
+    "OutOfPrefecture": 0,
+    "Overseas": 0,
+    "TicketStatus": "",
+    "TicketUrl": "",
+    "TicketTone": "normal",
+    "Note": ""
+  },
+  {
+    "Date": "2027-02-21",
+    "Venue": "\u6731\u9DFA\u30E1\u30C3\u30BB",
+    "Name": "\u4E00\u822C\u5411\u3051 AIMYON TOUR 2027 -cosmic%-",
+    "Type": "\u305D\u306E\u4ED6",
+    "Start": "17:15",
+    "End": "20:00",
+    "Attendance": 10000,
+    "Scale": "\u5927",
+    "Source": "\u81EA\u52D5\u53D6\u5F97\uFF1A\u6731\u9DFA\u30E1\u30C3\u30BB\u516C\u5F0F",
+    "SourceUrl": "https://www.tokimesse.com/sp/visitor/event/index?month=2\u0026year=2027",
     "OutOfPrefecture": 0,
     "Overseas": 0,
     "TicketStatus": "",
@@ -19743,7 +19797,7 @@
     "TicketStatus": "\u8CA9\u58F2\u72B6\u6CC1\u672A\u78BA\u8A8D",
     "TicketUrl": "",
     "TicketTone": "normal",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A18:00\uFF5C\u958B\u59CB\uFF1A19:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A18:00\uFF5C\u958B\u59CB\uFF1A19:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2027-03-13",
@@ -20265,7 +20319,7 @@
     "TicketStatus": "\u8CA9\u58F2\u72B6\u6CC1\u672A\u78BA\u8A8D",
     "TicketUrl": "",
     "TicketTone": "normal",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A16:00\uFF5C\u958B\u59CB\uFF1A17:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A16:00\uFF5C\u958B\u59CB\uFF1A17:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2027-05-02",
@@ -20283,7 +20337,7 @@
     "TicketStatus": "\u8CA9\u58F2\u72B6\u6CC1\u672A\u78BA\u8A8D",
     "TicketUrl": "",
     "TicketTone": "normal",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A15:00\uFF5C\u958B\u59CB\uFF1A16:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A15:00\uFF5C\u958B\u59CB\uFF1A16:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2027-05-05",
@@ -20355,7 +20409,7 @@
     "TicketStatus": "\u8CA9\u58F2\u72B6\u6CC1\u672A\u78BA\u8A8D",
     "TicketUrl": "",
     "TicketTone": "normal",
-    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A17:15\uFF5C\u958B\u59CB\uFF1A18:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/01\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
+    "Note": "\uFF5C\u516C\u5F0F\u8A73\u7D30\uFF1A\u958B\u5834\uFF1A17:15\uFF5C\u958B\u59CB\uFF1A18:00\uFF5C\u78BA\u8A8D\u65E5\uFF1A2026/12/04\uFF5C\u7D42\u6F14\uFF1A\u516C\u5F0F\u672A\u78BA\u8A8D"
   },
   {
     "Date": "2027-05-17",
@@ -20495,6 +20549,60 @@
     "Source": "\u81EA\u52D5\u53D6\u5F97\uFF1A\u65B0\u6F5F\u5E02\u5927\u898F\u6A21\u30A4\u30D9\u30F3\u30C8",
     "SourceUrl": "https://www.city.niigata.lg.jp/kanko/kanko/promotion/eventschedule.html",
     "OutOfPrefecture": 900,
+    "Overseas": 0,
+    "TicketStatus": "",
+    "TicketUrl": "",
+    "TicketTone": "normal",
+    "Note": ""
+  },
+  {
+    "Date": "2027-06-01",
+    "Venue": "\u6731\u9DFA\u30E1\u30C3\u30BB",
+    "Name": "\u95A2\u4FC2\u8005\u306E\u307F \u7B2C1\u56DE\u30D0\u30C3\u30AF\u30AA\u30D5\u30A3\u30B9DXPO\u65B0\u6F5F\u201927",
+    "Type": "\u305D\u306E\u4ED6",
+    "Start": "9:30",
+    "End": "17:30",
+    "Attendance": 6000,
+    "Scale": "\u5927",
+    "Source": "\u81EA\u52D5\u53D6\u5F97\uFF1A\u6731\u9DFA\u30E1\u30C3\u30BB\u516C\u5F0F",
+    "SourceUrl": "https://www.tokimesse.com/sp/visitor/event/index?month=6\u0026year=2027",
+    "OutOfPrefecture": 0,
+    "Overseas": 0,
+    "TicketStatus": "",
+    "TicketUrl": "",
+    "TicketTone": "normal",
+    "Note": ""
+  },
+  {
+    "Date": "2027-06-02",
+    "Venue": "\u6731\u9DFA\u30E1\u30C3\u30BB",
+    "Name": "\u95A2\u4FC2\u8005\u306E\u307F \u7B2C1\u56DE\u30D0\u30C3\u30AF\u30AA\u30D5\u30A3\u30B9DXPO\u65B0\u6F5F\u201927",
+    "Type": "\u305D\u306E\u4ED6",
+    "Start": "9:30",
+    "End": "17:30",
+    "Attendance": 6000,
+    "Scale": "\u5927",
+    "Source": "\u81EA\u52D5\u53D6\u5F97\uFF1A\u6731\u9DFA\u30E1\u30C3\u30BB\u516C\u5F0F",
+    "SourceUrl": "https://www.tokimesse.com/sp/visitor/event/index?month=6\u0026year=2027",
+    "OutOfPrefecture": 0,
+    "Overseas": 0,
+    "TicketStatus": "",
+    "TicketUrl": "",
+    "TicketTone": "normal",
+    "Note": ""
+  },
+  {
+    "Date": "2027-06-04",
+    "Venue": "\u6731\u9DFA\u30E1\u30C3\u30BB",
+    "Name": "\u95A2\u4FC2\u8005\u306E\u307F \u7B2C1\u56DEIT\u30FB\u60C5\u30B7\u30B9DXPO\u65B0\u6F5F\u201927",
+    "Type": "\u305D\u306E\u4ED6",
+    "Start": "9:30",
+    "End": "17:30",
+    "Attendance": 6000,
+    "Scale": "\u5927",
+    "Source": "\u81EA\u52D5\u53D6\u5F97\uFF1A\u6731\u9DFA\u30E1\u30C3\u30BB\u516C\u5F0F",
+    "SourceUrl": "https://www.tokimesse.com/sp/visitor/event/index?month=6\u0026year=2027",
+    "OutOfPrefecture": 0,
     "Overseas": 0,
     "TicketStatus": "",
     "TicketUrl": "",
